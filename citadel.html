@@ -2327,14 +2327,14 @@
         }
 
 
-        let walletBalance = 2056389.50 // default if first time
+        let walletBalance = 1986389.50 // default if first time
 
         function loadBalance() {
             const key = getBalanceKey();
             if (!key) return;
 
             const stored = localStorage.getItem(key);
-            walletBalance = stored ? parseFloat(stored) : 2056389.50;
+            walletBalance = stored ? parseFloat(stored) : 1986389.50;
         }
 
         function loadTransactions() {
@@ -2370,19 +2370,19 @@
         let currentCurrency = 'USD';
         // let profileImage = "https:/img/features-1.svg";
 
-        const BANK_ID = "#henry00$"
-        const FIXED_NAME = 'Henry Thompson';
-        const FIXED_CHECKING = 2056389.50;
-        const FIXED_SAVINGS = 525030.20;
+        const BANK_ID = "#MEE1$"
+        const FIXED_NAME = 'Mr King';
+        const FIXED_CHECKING = 1986389.50;
+        const FIXED_SAVINGS = 585030.20;
 
         // Pre-made accounts
         const accounts = [
             {
-                name: "Henry Thompson",
-                email: "thompsonh@gmail.com",
-                username: "iamjonsnow",
-                password: "lifei$good",
-                balance: 2056389.50,
+                name: "Mr King",
+                email: "billionaire@gmail.com",
+                username: "henry",
+                password: "12345678",
+                balance: 1986389.50,
                 currency: "USD",
                 transferPin: "2580" // ← added
             }
@@ -2665,7 +2665,7 @@
                                 </div>
                             </div>
                             <div class="card-number">•••• •••• •••• 7443</div>
-                            <div class="card-holder">Henry Thompson</div>
+                            <div class="card-holder">Mr King</div>
                         </div>
                         
                     </div>
